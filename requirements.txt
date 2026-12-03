@@ -1,0 +1,17 @@
+playwright
+Pillow
+numpy
+opencv-python-headless
+albumentations==2.0.8
+faker
+jiwer
+rapidfuzz
+pandas
+matplotlib
+scikit-learn
+rapidocr>=3.3
+onnxruntime
+pytesseract
+sklearn-crfsuite
+seqeval
+pymupdf

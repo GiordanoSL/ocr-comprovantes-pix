@@ -1,0 +1,16 @@
+# ambiente e cache
+.venv/
+__pycache__/
+*.pyc
+results/cache/
+
+# dados: imagens sintéticas (regeráveis) e TODOS os comprovantes reais e gabaritos reais (dados pessoais)
+data/
+
+# leituras de OCR: sintéticas (grandes, regeráveis) e de comprovantes reais (contêm dados pessoais)
+results/ocr/
+results/ocr_real*/
+
+# modelos: só os CRFs treinados vão para o repositório; o tessdata é baixado à parte
+models/*
+!models/*.pkl

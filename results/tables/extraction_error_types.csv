@@ -1,0 +1,16 @@
+source,model,missing,ok,spurious,wrong
+oracle,crf_gold,18,8893,0,89
+oracle,crf_ocr,16,8877,0,107
+oracle,rules,24,8905,1,70
+rapidocr_v5latin,crf_gold,1331,7066,5,598
+rapidocr_v5latin,crf_ocr,1045,7251,0,704
+rapidocr_v5latin,rules,1636,6810,1,553
+rapidocr_v6small,crf_gold,619,3590,0,291
+rapidocr_v6small,crf_ocr,467,3698,0,335
+rapidocr_v6small,rules,759,3490,1,250
+rapidocr_v6tiny,crf_gold,1721,6332,0,947
+rapidocr_v6tiny,crf_ocr,1250,6677,0,1073
+rapidocr_v6tiny,rules,1877,6343,0,780
+tesseract_psm4,crf_gold,3334,4475,1,1190
+tesseract_psm4,crf_ocr,2758,4834,0,1408
+tesseract_psm4,rules,3298,4447,1,1254

@@ -1,0 +1,5 @@
+engine,bank_acc,time_mean_s
+rapidocr_v5latin,1.0,12.645477825019043
+rapidocr_v6small,1.0,14.898572204983793
+rapidocr_v6tiny,1.0,3.2153560274862683
+tesseract_psm4,1.0,2.5601568225072695

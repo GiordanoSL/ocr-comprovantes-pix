@@ -1,0 +1,13 @@
+engine,model,missing,ok,spurious,wrong
+rapidocr_v5latin,crf_gold,43,336,4,17
+rapidocr_v5latin,crf_ocr,37,353,0,10
+rapidocr_v5latin,rules,0,398,0,2
+rapidocr_v6small,crf_gold,40,324,8,28
+rapidocr_v6small,crf_ocr,37,328,0,35
+rapidocr_v6small,rules,0,388,0,12
+rapidocr_v6tiny,crf_gold,77,308,0,15
+rapidocr_v6tiny,crf_ocr,38,353,0,9
+rapidocr_v6tiny,rules,1,390,0,9
+tesseract_psm4,crf_gold,78,260,0,62
+tesseract_psm4,crf_ocr,43,272,0,85
+tesseract_psm4,rules,10,330,0,60

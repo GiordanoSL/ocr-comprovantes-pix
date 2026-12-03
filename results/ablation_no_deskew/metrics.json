@@ -1,0 +1,94 @@
+{
+  "extraction_summary": [
+    {
+      "source": "oracle",
+      "model": "crf_gold",
+      "split": "test",
+      "n": 600,
+      "field_score": 0.9909712116643916,
+      "ci95_lo": 0.9875890043012658,
+      "ci95_hi": 0.9939354499641948,
+      "doc_all_exact": 0.8883333333333333
+    },
+    {
+      "source": "oracle",
+      "model": "crf_gold",
+      "split": "test_hard",
+      "n": 300,
+      "field_score": 0.8756696829176392,
+      "ci95_lo": 0.8554628425139137,
+      "ci95_hi": 0.8937713367599087,
+      "doc_all_exact": 0.44
+    },
+    {
+      "source": "oracle",
+      "model": "rules",
+      "split": "test",
+      "n": 600,
+      "field_score": 0.9751472450511358,
+      "ci95_lo": 0.9671594182826233,
+      "ci95_hi": 0.9821403917879123,
+      "doc_all_exact": 0.8833333333333333
+    },
+    {
+      "source": "oracle",
+      "model": "rules",
+      "split": "test_hard",
+      "n": 300,
+      "field_score": 0.7566345568985232,
+      "ci95_lo": 0.7305090480408137,
+      "ci95_hi": 0.7831377888381507,
+      "doc_all_exact": 0.2966666666666667
+    }
+  ],
+  "extraction_per_condition": {
+    "oracle|crf_gold": {
+      "clean": 0.9972573547915101,
+      "hard": 0.8756696829176391,
+      "photo": 0.9701319226148388,
+      "shared": 0.9980476575523144
+    },
+    "oracle|rules": {
+      "clean": 0.9972288464935524,
+      "hard": 0.7566345568985231,
+      "photo": 0.9043892911379108,
+      "shared": 0.9986883841193006
+    }
+  },
+  "bank_classification": [
+    {
+      "source": "oracle",
+      "acc": 1.0,
+      "acc_masked": 1.0,
+      "confusion_masked": [
+        [
+          300,
+          0,
+          0
+        ],
+        [
+          0,
+          300,
+          0
+        ],
+        [
+          0,
+          0,
+          300
+        ]
+      ]
+    }
+  ],
+  "lobo": {
+    "oracle|crf_lobo": {
+      "bradesco": 0.7932539828431372,
+      "caixa": 0.7723347222222222,
+      "nubank": 0.5697132571963739
+    },
+    "oracle|rules": {
+      "bradesco": 0.9799305367225981,
+      "caixa": 0.9913340268628312,
+      "nubank": 0.9541771715679777
+    }
+  }
+}

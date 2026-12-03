@@ -1,0 +1,11 @@
+field,n_docs_with_field
+chave_pix,20.0
+data_hora,40.0
+e2e_id,40.0
+pagador_doc,40.0
+pagador_instituicao,40.0
+pagador_nome,40.0
+recebedor_doc,33.0
+recebedor_instituicao,40.0
+recebedor_nome,40.0
+valor,40.0
